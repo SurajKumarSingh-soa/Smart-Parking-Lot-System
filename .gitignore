@@ -1,0 +1,10 @@
+# Compiled Java bytecode - auto-generated, don't push these
+out/
+
+# IntelliJ IDEA project files (optional - you can push these if you want teammates to open in IntelliJ easily)
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
